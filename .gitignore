@@ -27,3 +27,7 @@ Thumbs.db
 # Temporary files
 *.log
 .pytest_cache/
+models/
+transactions.csv
+models/
+transactions.csv
