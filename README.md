@@ -35,15 +35,15 @@ PricePulse AI is a local machine learning application for dynamic retail pricing
 Add screenshots of the running application to `docs/images/` and uncomment the corresponding references.
 
 ### 3.1 Overview dashboard
-<!-- ![Overview](docs/images/dashboard.png) -->
-### 3.2 Price recommendation and demand forecast
-<!-- ![Pricing](docs/images/pricing.png) -->
-### 3.3 SHAP visualization
-<!-- ![SHAP](docs/images/shap.png) -->
-### 3.4 Pricing history
-<!-- ![History](docs/images/history.png) -->
-### 3.5 Streamlit analytics and monitoring
-<!-- ![Analytics](docs/images/analytics.png) -->
+<img width="926" height="231" alt="image" src="https://github.com/user-attachments/assets/34cdf728-de63-4aa5-9077-bb6f812623bf" />
+
+### 3.2Transaction Analysis and AI Risk Assessment
+<img width="945" height="421" alt="image" src="https://github.com/user-attachments/assets/61401766-40f1-4f45-b323-e6c7bdefb311" />
+
+
+### 3.3 Transaction Audit History
+<img width="948" height="411" alt="image" src="https://github.com/user-attachments/assets/4df21e4f-3476-45fa-8d6a-72220420c6b5" />
+
 
 ## 04 · Technology stack
 
